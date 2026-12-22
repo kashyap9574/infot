@@ -29,7 +29,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Nexus infOT","url":"https://nexusinfot.com/","logo":"https://nexusinfot.com/og-image.png","email":"info@nexusprivatelimited.com","description":"Technology company in Surat, India building AI assistants, games and business apps.","address":{"@type":"PostalAddress","streetAddress":"Time Trade Center","addressLocality":"Surat","postalCode":"395006","addressRegion":"Gujarat","addressCountry":"IN"},"founder":{"@type":"Person","name":"Kashyap Bhesaniya","jobTitle":"CEO","url":"https://kashyapbhesaniya.com"},"knowsAbout":["AI chat assistants","AI voice bots","Mobile games","Web games","Business software","Export management software"],"areaServed":"Worldwide"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Nexus infOT","url":"https://nexusinfot.com/","logo":"https://nexusinfot.com/og-image.png","email":"support@nexusinfot.com","description":"Technology company in Surat, India building AI assistants, games and business apps.","address":{"@type":"PostalAddress","streetAddress":"Time Trade Center","addressLocality":"Surat","postalCode":"395006","addressRegion":"Gujarat","addressCountry":"IN"},"founder":{"@type":"Person","name":"Kashyap Bhesaniya","jobTitle":"CEO","url":"https://kashyapbhesaniya.com"},"knowsAbout":["AI chat assistants","AI voice bots","Mobile games","Web games","Business software","Export management software"],"areaServed":"Worldwide"}</script>
 <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('ready')},3000)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1341,8 +1341,8 @@ a.ph:hover{border-color:var(--hud); color:var(--ink)}
       <h2 class="wipe" id="contact-title">Got an idea? Let's build it.</h2>
       <p class="lede2">Tell us what you want to make: an assistant, a game, an app or something nobody has tried yet. We will reply with honest next steps.</p>
       <div class="contact-row">
-        <a class="btn btn-primary mag" href="mailto:info@nexusprivatelimited.com">Contact our team</a>
-        <a class="ph solid addr" href="mailto:info@nexusprivatelimited.com" aria-label="Email info@nexusprivatelimited.com"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Email</span> <b translate="no">info@nexusprivatelimited.com</b></a>
+        <a class="btn btn-primary mag" href="mailto:support@nexusinfot.com">Contact our team</a>
+        <a class="ph solid addr" href="mailto:support@nexusinfot.com" aria-label="Email support@nexusinfot.com"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 6.5 12 13l8.5-6.5" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Email</span> <b translate="no">support@nexusinfot.com</b></a>
         <a class="ph solid addr" href="https://www.google.com/maps/search/?api=1&amp;query=Time+Trade+Center+Surat+395006+Gujarat" target="_blank" rel="noopener" aria-label="Office address on Google Maps: Time Trade Center, Surat 395006, Gujarat, India"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="9.5" r="2.4" fill="currentColor"/></svg><span>Time Trade Center, Surat 395006, Gujarat, India</span></a>
       </div>
     </div>
@@ -3283,7 +3283,7 @@ const celebrate = el => { if (fx && el) fx.celebrate(el); };
   }
   /* anything else goes to the AI: Claude inside the Claude viewer, the Nexus server on our own site */
   const inViewer = !!(window.claude && typeof window.claude.use === 'function');
-  const NEXI_API = 'https://api.nexusprivatelimited.com/nexi';
+  const NEXI_API = 'https://nexi.kashyapbhesaniya16.workers.dev/nexi';
   const canApi = !inViewer && /^https?:$/.test(location.protocol);
   const GO = ['services', 'nexi', 'work', 'play', 'process', 'quote', 'voices', 'about', 'contact', 'top'];
   const hist = [];
@@ -3293,7 +3293,7 @@ const celebrate = el => { if (fx && el) fx.celebrate(el); };
   function facts() {
     let prices = '';
     try { prices = Object.values(QUOTE.types).map(t => t.name + ' $' + t.price[0].toLocaleString('en-US') + '–' + t.price[1].toLocaleString('en-US')).join('; '); } catch (e) {}
-    return 'Nexus infOT is a software company at Time Trade Center, Surat 395006, Gujarat, India. CEO: Kashyap Bhesaniya. Email: info@nexusprivatelimited.com.\n' +
+    return 'Nexus infOT is a software company at Time Trade Center, Surat 395006, Gujarat, India. CEO: Kashyap Bhesaniya. Email: support@nexusinfot.com.\n' +
       'It builds AI chat and voice assistants (WhatsApp, website, phone; English, Hindi, Hinglish), mobile and web games, business apps (billing, inventory, ERP, export tools), websites, and innovation-lab prototypes (IoT sensors, camera quality checks).\n' +
       'Projects: Nexus Core (desktop voice assistant), Nexus Voice (Hinglish voice bot), AI Student (study companion), Export Manager, and five games playable on this page: Byte Runner, Byte Stack, Bug Smash, Super Over, Data Snake.\n' +
       'Price estimates in US dollars for a standard project: ' + prices + '. The final quote comes after a free discovery call.\n' +
@@ -3582,7 +3582,7 @@ ${JSON.stringify(Object.fromEntries(keys.map((k, i) => [i, k])))}`;
   const loadCache = id => { try { const c = JSON.parse(store.get('nexus-tr:' + id) || 'null'); return c && c.v === VER ? (c.d || {}) : null; } catch (e) { return null; } };
   const saveCache = (id, d) => store.set('nexus-tr:' + id, JSON.stringify({ v: VER, d }));
   /* Nexus API (Cloudflare Worker + Groq) for languages we have not translated ourselves, on our own website */
-  const TR_API = 'https://api.nexusprivatelimited.com/translate';
+  const TR_API = 'https://nexi.kashyapbhesaniya16.workers.dev/translate';
   const useApi = !inClaude && /^https?:$/.test(location.protocol);
   const fail = code => { const x = new Error(code); x.code = code; return x; };
   const apiEngine = {
@@ -4459,7 +4459,7 @@ ${JSON.stringify(Object.fromEntries(keys.map((k, i) => [i, k])))}`;
 /* ---------- Quote engine ----------
    Prices are in US dollars. Edit QUOTE to change them; contact details go in QUOTE.contact. */
 const QUOTE = {
-  contact: { whatsapp: '', email: 'info@nexusprivatelimited.com' }, // e.g. whatsapp: '919800000000' (country code, no +), email: 'hello@your-domain.com'
+  contact: { whatsapp: '', email: 'support@nexusinfot.com' }, // e.g. whatsapp: '919800000000' (country code, no +), email: 'hello@your-domain.com'
   types: {
     chatbot: { name: 'AI chatbot', price: [1500, 4000], weeks: [3, 5], platform: 'web' },
     voice: { name: 'AI voice assistant', price: [2500, 6000], weeks: [4, 7], platform: 'web' },
